@@ -4,3 +4,7 @@
  * here depends on which file the bundler happens to emit first. */
 @import "./reset.css";
 @import "./site.css";
+
+/* no-tap-highlight: no blue rectangle when tapping buttons */
+* { -webkit-tap-highlight-color: transparent !important; }
+:focus:not(:focus-visible) { outline: none !important; }
