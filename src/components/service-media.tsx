@@ -45,6 +45,41 @@ export function ServiceMedia({ slug }: { slug: string }) {
             <img alt={pic.alt} height={pic.h} loading="lazy" src={pic.src} width={pic.w} />
           </figure>
         ))}
+        {/* A built site, not a mock-up: the restaurant demo, shown in a
+            phone because that is where it is meant to be scrolled. */}
+        <article className="work">
+          <div className="work__phone">
+            <video
+              aria-label="סרטון גלילה באתר נוקטורן: מהעיר בלילה, דרך המטבח, עד השולחן והתפריט"
+              autoPlay
+              height={768}
+              loop
+              muted
+              playsInline
+              poster="/assets/showcase/nocturne-poster.jpg"
+              preload="metadata"
+              src="/assets/showcase/nocturne.mp4"
+              width={392}
+            />
+          </div>
+          <div className="work__body">
+            <p className="work__eyebrow">פרויקט לדוגמה</p>
+            <h2 className="work__title">נוקטורן: מסעדת שף בסיציליה</h2>
+            <p className="work__text">
+              אתר הזמנות למסעדת יוקרה, שנפתח בצילום רציף בגוף ראשון שזז יחד עם הגלילה: מהעיר
+              בלילה, דרך המטבח והבר, עד השולחן והמלצרית. אחר כך תפריט עם עמוד לכל מנה, אדים
+              שעולים מהמנות החמות, עגלת הזמנה, מוזיקת רקע ובורר שפות בעברית ובאנגלית.
+            </p>
+            <a
+              className="work__go"
+              href="https://nocturne-restaurant-kappa.vercel.app"
+              rel="noopener"
+              target="_blank"
+            >
+              למעבר לאתר
+            </a>
+          </div>
+        </article>
       </section>
     );
   }

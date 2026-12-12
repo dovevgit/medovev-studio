@@ -3322,3 +3322,80 @@ html.a11y-cursor * {
   margin-bottom: clamp(1.5rem, 4vw, 2.4rem);
 }
 
+/* A finished site from the portfolio, under the mock-ups on the websites
+ * page: the site playing in a phone beside a few lines and a link. */
+.work {
+  display: grid;
+  grid-template-columns: minmax(0, 13rem) minmax(0, 1fr);
+  gap: clamp(1.2rem, 4vw, 2.4rem);
+  align-items: center;
+  padding: clamp(1.2rem, 3.5vw, 2rem);
+  border: 1px solid var(--page-edge);
+  border-radius: 1.2rem;
+  background: var(--page-card);
+}
+
+.work__phone {
+  padding: 0.45rem;
+  border-radius: 1.6rem;
+  background: #0d0a08;
+  box-shadow: 0 0 0 1px var(--page-edge), 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+.work__phone video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 392 / 768;
+  border-radius: 1.2rem;
+  background: #0d0a08;
+}
+
+.work__eyebrow {
+  margin: 0 0 0.35rem;
+  color: var(--page-gilt);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+}
+
+.work__title {
+  margin: 0 0 0.75rem;
+  color: var(--page-ink);
+  font-size: clamp(1.25rem, 3.4vw, 1.7rem);
+}
+
+.work__text {
+  margin: 0 0 1.3rem;
+  color: var(--page-ink-soft);
+  line-height: 1.75;
+}
+
+.work__go {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #e3b94a, #c9a042);
+  color: #1b1309;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.work__go:hover {
+  filter: brightness(1.08);
+}
+
+@media (max-width: 640px) {
+  .work {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .work__phone {
+    width: min(15rem, 72%);
+    margin-inline: auto;
+  }
+
+  .work__body {
+    text-align: center;
+  }
+}
+
